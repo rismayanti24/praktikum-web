@@ -13,6 +13,7 @@
 @endforeach
 </select></p><button type="submit">Terapkan</button></form>
 
+@if ($errors->any()) <p>{{ $errors->first() }}</p> @endif
 @can('kelola-buku') <p><a href="{{ route('buku.create') }}">Tambah Buku</a></p> @endcan
 @if (session('status')) <p>{{ session('status') }}</p> @endif
 
